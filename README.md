@@ -1,3 +1,6 @@
+<img width="1268" height="851" alt="Screenshot 2026-05-02 at 11 15 00" src="https://github.com/user-attachments/assets/59f16000-662b-472d-9a4a-6f826907c039" />
+<img width="1265" height="905" alt="Screenshot 2026-05-02 at 11 15 16" src="https://github.com/user-attachments/assets/bb8f05f2-647e-41b9-8e50-0c50a6364ab9" />
+<img width="1261" height="909" alt="Screenshot 2026-05-02 at 11 15 31" src="https://github.com/user-attachments/assets/1521bcef-f4b5-48b7-a248-87fa94583bdb" />
 # IP Address Tracker
 
 A responsive web application that tracks IP addresses and domains, displaying geolocation data and an interactive map. Built as part of the Per Scholas Software Engineering curriculum.
