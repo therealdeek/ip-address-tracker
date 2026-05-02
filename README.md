@@ -2,13 +2,11 @@
 
 A responsive web application that tracks IP addresses and domains, displaying geolocation data and an interactive map. Built as part of the Per Scholas Software Engineering curriculum.
 
-![IP Address Tracker Preview](./public/preview.png)
-
 ---
 
 ## Live Demo
 
-[View Live Site](#) ← replace this with your Vercel/Netlify URL after deploying
+[View Live Site](https://ip-address-tracker-chi-five.vercel.app)
 
 ---
 
@@ -20,6 +18,7 @@ A responsive web application that tracks IP addresses and domains, displaying ge
 - Interactive map that re-centers on every search
 - Responsive design for mobile and desktop
 - Error handling for invalid IPs or failed requests
+- ISP data reflects hosting infrastructure and may differ from domain ownership (e.g. CDN providers)
 
 ---
 
@@ -45,38 +44,39 @@ A responsive web application that tracks IP addresses and domains, displaying ge
 1. Clone the repository
 
 ```bash
-   git clone https://github.com/your-username/ip-address-tracker.git
-   cd ip-address-tracker
+git clone https://github.com/therealdeeks/ip-address-tracker.git
+cd ip-address-tracker
 ```
 
 2. Install dependencies
 
 ```bash
-   npm install
+npm install
 ```
 
 3. Set up your environment variables
 
 ```bash
-   cp .env.example .env
+cp .env.example .env
 ```
 
-   Open `.env` and replace the placeholder with your real IPify API key:
+Open `.env` and replace the placeholder with your real IPify API key:
 
-   > ⚠️ Never commit your `.env` file. It is listed in `.gitignore` and must stay local.
+> ⚠️ Never commit your `.env` file. It is listed in `.gitignore` and must stay local.
 
 4. Start the development server
 
 ```bash
-   npm run dev
+npm run dev
 ```
 
-   Open [http://localhost:5173](http://localhost:5173) in your browser.
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ---
 
 ## Project Structure
 
+```
 src/
 ├── components/
 │   ├── Header.tsx       # Background image, title, and search bar
@@ -90,6 +90,7 @@ src/
 │   └── ipData.ts        # TypeScript interfaces for the IPify API response
 ├── App.tsx
 └── main.tsx
+```
 
 ---
 
@@ -129,6 +130,22 @@ To deploy your own:
 4. Deploy
 
 > ⚠️ Do not skip step 3 — without the environment variable set in Vercel, the API calls will fail in production.
+
+---
+
+## Known Limitations
+
+- ISP results reflect IP infrastructure ownership, not domain ownership. Domains hosted on CDNs like Akamai or cloud providers like AWS may show the infrastructure provider rather than the brand name.
+- Geolocation accuracy varies by ISP and region. Results are approximate and intended for general location context only.
+
+---
+
+## Phase 2 Roadmap
+
+- Move API key server-side using Node/Express to eliminate browser exposure
+- Add travel optimization features — budget filtering, route planning, and points of interest
+- Implement session-based state management for traveler input
+- Add light/dark theme toggle
 
 ---
 
